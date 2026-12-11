@@ -1,0 +1,10 @@
+variable,aumento_rmse,sd
+dist_centro,0.7081,0.027
+edad_media_edif,0.2835,0.0123
+renta_media,0.231,0.0102
+plantas_media,0.1535,0.0125
+n_servicios_500m,0.0688,0.0029
+densidad_edif,0.0617,0.0034
+n_paradas_500m,0.054,0.0029
+pct_verde,0.0414,0.0026
+dist_parada,0.0334,0.0018

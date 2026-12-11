@@ -1,0 +1,15 @@
+# Librerías de Python del proyecto (scripts de la carpeta python/)
+
+# Carga de datos y PostGIS (scripts 01 a 10)
+pandas
+numpy
+geopandas
+pyogrio
+sqlalchemy
+psycopg2-binary
+openpyxl
+osmnx
+
+# Modelo de predicción (20_modelo.py)
+scikit-learn>=1.4
+matplotlib

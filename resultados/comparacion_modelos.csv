@@ -1,0 +1,9 @@
+modelo,pesos,hiperparametros,rmse,mae,r2,mejora_vs_media_%
+media,no,-,1.6312,1.3436,-0.1143,0.0
+regresion_renta,no,-,1.4267,1.1736,0.1475,12.5345
+ridge,no,{'modelo__alpha': 100},1.202,0.9779,0.3949,26.3088
+ridge,sí,{'modelo__alpha': 100},1.2491,1.0178,0.3466,23.4248
+random_forest,no,"{'modelo__max_features': 0.5, 'modelo__min_samples_leaf': 5}",1.1386,0.9027,0.4571,30.2011
+random_forest,sí,"{'modelo__max_features': 0.5, 'modelo__min_samples_leaf': 5}",1.1935,0.9576,0.4035,26.8341
+gradient_boosting,no,"{'modelo__learning_rate': 0.03, 'modelo__max_depth': 3, 'modelo__min_samples_leaf': 10}",1.1527,0.9074,0.4436,29.3353
+gradient_boosting,sí,"{'modelo__learning_rate': 0.03, 'modelo__max_depth': 3, 'modelo__min_samples_leaf': 10}",1.2184,0.9863,0.3783,25.3049
