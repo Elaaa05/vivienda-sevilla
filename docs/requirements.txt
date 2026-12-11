@@ -9,6 +9,8 @@ sqlalchemy
 psycopg2-binary
 openpyxl
 osmnx
+libpysal 
+esda
 
 # Modelo de predicción (20_modelo.py)
 scikit-learn>=1.4
